@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Book a Lesson – BrightPath Tutoring</title>
+  
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="BrightPath Tutoring – Personalised tutoring for primary, high school, and university students. Online or in-person. Johannesburg-based." />
+<meta property="og:title" content="BrightPath Tutoring" />
+<meta property="og:description" content="Guiding every learner toward success." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.brightpathtutors.co.za" />
+<meta property="og:image" content="assets/img/og-image.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css" />
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml" />
+
+</head>
+<body>
+  
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="BrightPath Tutoring home">
+      <img src="assets/img/logo.svg" alt="BrightPath Tutoring logo" class="logo" />
+      <span>BrightPath Tutoring</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">☰</button>
+    <nav id="primary-nav" class="site-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="subjects.html">Subjects</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="booking.html" class="btn btn-primary">Book</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <main class="section">
+    <div class="container narrow">
+      <h1>Book a Lesson</h1>
+      <p>Fill in the form below to request a session. We’ll confirm your time via WhatsApp or email.</p>
+      <form id="booking-form" class="form card" novalidate>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="student-name">Student Name</label>
+            <input id="student-name" name="studentName" type="text" required placeholder="e.g., Thabo M." />
+            <small class="error">Please enter the student’s name</small>
+          </div>
+          <div class="form-group">
+            <label for="guardian-name">Parent/Guardian (if applicable)</label>
+            <input id="guardian-name" name="guardianName" type="text" placeholder="e.g., Ms Maje" />
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="contact">WhatsApp or Email</label>
+            <input id="contact" name="contact" type="text" required placeholder="e.g., +27 82 000 0000 or name@email.com" />
+            <small class="error">Please provide a contact</small>
+          </div>
+          <div class="form-group">
+            <label for="level">Level</label>
+            <select id="level" name="level" required>
+              <option value="">Select...</option>
+              <option>Primary (Gr 1–7)</option>
+              <option>High School (Gr 8–12)</option>
+              <option>University</option>
+            </select>
+            <small class="error">Select a level</small>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" required placeholder="e.g., Maths, Physical Science" />
+            <small class="error">Please enter a subject</small>
+          </div>
+          <div class="form-group">
+            <label for="mode">Mode</label>
+            <select id="mode" name="mode" required>
+              <option value="">Select...</option>
+              <option>Online</option>
+              <option>In‑Person (Johannesburg)</option>
+            </select>
+            <small class="error">Select a mode</small>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="date">Preferred Date</label>
+            <input id="date" name="date" type="date" required />
+            <small class="error">Choose a date</small>
+          </div>
+          <div class="form-group">
+            <label for="time">Preferred Time</label>
+            <input id="time" name="time" type="time" required />
+            <small class="error">Choose a time</small>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="notes">Notes</label>
+          <textarea id="notes" name="notes" rows="4" placeholder="Tell us about goals, topics, or exam dates"></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Request Booking</button>
+          <a class="btn btn-outline" id="whatsapp-link" href="#" target="_blank" rel="noopener">Send via WhatsApp</a>
+        </div>
+        <p id="form-success" class="success" hidden>Thanks! Your request was received. We’ll get back to you shortly.</p>
+      </form>
+      <p class="muted mt-1">Need to chat first? <a href="https://wa.me/27825550134" target="_blank" rel="noopener">Message us on WhatsApp</a>.</p>
+    </div>
+  </main>
+  
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>BrightPath Tutoring</h3>
+      <p>Guiding every learner toward success.</p>
+      <p class="muted">© <span id="year"></span> BrightPath Tutoring. All rights reserved.</p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul class="list-unstyled">
+        <li>WhatsApp: <a href="https://wa.me/27825550134" target="_blank" rel="noopener">+27 82 555 0134</a></li>
+        <li>Email: <a href="mailto:info@brightpathtutors.co.za">info@brightpathtutors.co.za</a></li>
+        <li>Location: Johannesburg</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul class="list-unstyled">
+        <li><a href="subjects.html">Subjects</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="booking.html">Book a Lesson</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
